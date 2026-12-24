@@ -1,5 +1,20 @@
 # CAKRAWALA — Scholarly Discovery Theme
 
+<!-- DIFOSS-DOWNLOADS-START -->
+## Download Statistics
+
+| Version | Package | Downloads |
+|---|---|---:|
+| v1.0.0 | cakrawala_theme-1.0.0.epm | ![Downloads](https://img.shields.io/github/downloads/slimsetd/cakrawala-eprints/v1.0.0/cakrawala_theme-1.0.0.epm?label=EPM) |
+
+**Total EPM downloads at last check: 1**
+
+Checked: 2026-12-24 02:13 UTC
+
+Download counts are not unique users or installations.
+<!-- DIFOSS-DOWNLOADS-END -->
+
+
 **Version 1.0.0 — initial public release candidate**
 
 CAKRAWALA is a search-oriented academic discovery theme for EPrints 3.4.7 with Bazaar enabled, developed by the Difoss Development Team. Its warm-paper and deep-green editorial design emphasizes discovery, search and collection navigation.
