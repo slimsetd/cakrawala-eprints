@@ -1,17 +1,20 @@
 # CAKRAWALA — Scholarly Discovery Theme
 
 <!-- DIFOSS-DOWNLOADS-START -->
-## Download Statistics
+## GitHub Usage Statistics
 
-| Version | Package | Downloads |
-|---|---|---:|
-| v1.0.0 | cakrawala_theme-1.0.0.epm | ![Downloads](https://img.shields.io/github/downloads/slimsetd/cakrawala-eprints/v1.0.0/cakrawala_theme-1.0.0.epm?label=EPM) |
+| Indicator | Count |
+|---|---:|
+| Source / Release ZIP Downloads | 1 |
+| Total Release Asset Downloads | 2 |
+| Git Clones (14 days) | 0 |
+| Unique Cloners (14 days) | 0 |
+| Repository Views (14 days) | 0 |
 
-**Total EPM downloads at last check: 1**
+Last updated: 2026-12-24 02:15 UTC
 
-Checked: 2026-12-24 02:13 UTC
-
-Download counts are not unique users or installations.
+Source: GitHub API. These metrics indicate distribution
+and repository activity, not confirmed installations.
 <!-- DIFOSS-DOWNLOADS-END -->
 
 
