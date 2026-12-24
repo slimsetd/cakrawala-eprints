@@ -1,0 +1,195 @@
+/* CAKRAWALA 1.0.0 — Difoss Development Team.
+   LGPL-3.0-only for Difoss contributions; see NOTICE.md. */
+body.cakrawala-theme {
+  --cak-ink:#182e27; --cak-green:#234e3e; --cak-deep:#193b30;
+  --cak-cream:#f7f5ee; --cak-paper:#fffefa; --cak-line:#d9ddd2;
+  --cak-muted:#4f5f56; --cak-gold:#bba06a; --cak-soft:#e7ede3;
+  margin:0; background:var(--cak-cream); color:var(--cak-ink);
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  font-size:15px; line-height:1.55;
+}
+.cak-header *, .cak-home *, .cak-footer * {box-sizing:border-box}
+.cakrawala-theme a {color:var(--cak-deep)}
+.cakrawala-theme a:focus-visible,.cakrawala-theme button:focus-visible,
+.cakrawala-theme input:focus-visible,.cakrawala-theme select:focus-visible,
+.cakrawala-theme textarea:focus-visible {outline:3px solid #9d6d29;outline-offset:3px}
+.cakrawala-theme #wrapper {width:100%;max-width:none;margin:0;background:none}
+.cakrawala-theme .cak-skip {position:absolute;left:12px;top:-80px;background:white;padding:10px 16px;z-index:20}
+.cakrawala-theme .cak-skip:focus {top:8px}
+.cakrawala-theme .cak-header {background:var(--cak-paper)}
+.cak-masthead,.cak-nav,.cak-session,.cak-footer-inner {max-width:1260px;margin:auto;padding-left:32px;padding-right:32px}
+.cak-masthead {min-height:100px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:20px;padding-bottom:20px}
+.cak-identity {display:flex;align-items:center;gap:18px;text-decoration:none;color:var(--cak-ink);min-width:0}
+.cak-identity img {max-width:145px;max-height:55px;object-fit:contain}
+.cak-identity strong {display:block;font:700 clamp(19px,2vw,27px)/1.2 Georgia,"Times New Roman",serif;overflow-wrap:anywhere}
+.cak-identity small {display:block;color:var(--cak-muted);font-size:12px;letter-spacing:.06em;margin-top:4px}
+.cakrawala-theme .cak-account {border:1px solid var(--cak-green);color:var(--cak-deep);padding:9px 14px;text-decoration:none;font-size:13px;font-weight:650;white-space:nowrap}
+.cak-navband {background:var(--cak-deep);border-bottom:4px solid var(--cak-gold)}
+.cak-nav {display:flex;align-items:center;flex-wrap:wrap;gap:0}
+.cakrawala-theme .cak-nav a {color:#fff;text-decoration:none;padding:15px 19px;font-size:14px;font-weight:550}
+.cakrawala-theme .cak-nav a:first-child {padding-left:0;padding-right:24px}
+.cakrawala-theme .cak-nav a:hover {text-decoration:underline;text-underline-offset:5px}
+.cak-session {padding-top:8px;padding-bottom:8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:12px}
+.cak-session:empty {display:none}
+.cakrawala-theme #main_content {width:auto;max-width:1260px;margin:0 auto;padding:28px 32px 52px;min-height:50vh}
+.cakrawala-theme .ep_tm_page_content {margin:0;padding:0;width:auto;max-width:none;background:transparent;border:0;color:var(--cak-ink)}
+.cakrawala-theme .ep_tm_pagetitle {font:700 clamp(22px,2.8vw,32px)/1.25 Georgia,"Times New Roman",serif;color:var(--cak-ink);margin:10px 0 22px}
+.cakrawala-theme .cak-home {width:100%}
+.cakrawala-theme #page-title:has(+ .cak-home) {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.cak-discovery {display:grid;grid-template-columns:1.12fr .88fr;align-items:stretch;gap:0;background:var(--cak-paper);border:1px solid var(--cak-line);border-top:4px solid var(--cak-green)}
+.cak-intro {padding:49px 44px 48px;border-right:1px solid var(--cak-line)}
+.cak-intro .cak-kicker {font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--cak-muted);margin:0 0 23px}
+.cak-intro h2 {font:500 clamp(35px,4.4vw,65px)/1.04 Georgia,"Times New Roman",serif;letter-spacing:-.04em;margin:0 0 20px;color:var(--cak-ink)}
+.cak-intro p:not(.cak-kicker) {font-size:16px;max-width:42ch;margin:0 0 20px;color:var(--cak-muted)}
+.cakrawala-theme .cak-textlink {font-size:14px;font-weight:650;text-underline-offset:4px}
+.cak-finder {padding:35px 34px;background:var(--cak-soft);display:flex;flex-direction:column;justify-content:center}
+.cak-finder h2 {font:700 26px/1.25 Georgia,"Times New Roman",serif;margin:0 0 9px}
+.cak-finder p {color:var(--cak-muted);margin:0 0 20px;font-size:14px}
+.cak-search {display:flex;flex-direction:column;gap:10px;margin:0 0 15px}
+.cak-search label {font-weight:650;font-size:13px}
+.cakrawala-theme .cak-search input[type="text"] {width:100%;min-height:49px;padding:12px 14px;border:1px solid #8c9d8d;border-radius:2px;background:white;color:#182e27;font:inherit}
+.cakrawala-theme .cak-search button {min-height:46px;display:flex;align-items:center;justify-content:space-between;background:var(--cak-green);color:white;border:0;border-radius:2px;font:650 15px system-ui,sans-serif;padding:11px 16px;cursor:pointer}
+.cakrawala-theme .cak-search button:hover {background:var(--cak-deep)}
+.cakrawala-theme .cak-advanced {font-size:13px;text-underline-offset:3px;color:var(--cak-deep)}
+.cak-directory {margin-top:35px}
+.cak-directory-head h2,.cak-services h2 {font:700 25px/1.2 Georgia,"Times New Roman",serif;margin:0 0 13px;color:var(--cak-ink)}
+.cak-directory-row {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--cak-line);background:var(--cak-paper)}
+.cakrawala-theme .cak-directory-row a {display:flex;justify-content:space-between;align-items:flex-start;gap:14px;text-decoration:none;padding:22px 20px;min-height:125px}
+.cak-directory-row a+a {border-left:1px solid var(--cak-line)}
+.cak-directory-row a:hover {background:var(--cak-soft)}
+.cak-directory-row strong {display:block;font:700 19px/1.25 Georgia,"Times New Roman",serif;margin:0 0 7px}
+.cak-directory-row small {display:block;color:var(--cak-muted);font-size:13px;line-height:1.5}
+.cak-arrow {color:var(--cak-green);font-size:20px;line-height:1.2}
+.cak-services {margin-top:30px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid var(--cak-line);padding-top:24px}
+.cak-services h2 {font-size:22px;margin-bottom:6px}
+.cak-services p {color:var(--cak-muted);margin:0;font-size:13px}
+.cak-services nav {display:flex;flex-wrap:wrap;gap:12px 20px}
+.cak-services a {font-size:13px;text-underline-offset:4px;font-weight:600}
+.cak-footer {background:var(--cak-deep);color:white}
+.cak-footer-inner {padding-top:34px;padding-bottom:30px;display:flex;justify-content:space-between;gap:32px}
+.cak-wordmark {font:700 24px Georgia,"Times New Roman",serif;color:white;letter-spacing:.055em}
+.cak-footer p {font-size:13px;color:#e0e9e2;margin:8px 0}
+.cak-footer-links {display:grid;gap:8px;align-content:start}
+.cakrawala-theme .cak-footer a {color:#eff8f1;font-size:13px;text-underline-offset:3px}
+.cakrawala-theme .ep_tm_footer {background:#102a23;color:#d8e8dc;margin:0;padding:16px 32px;border:0}
+.cakrawala-theme .ep_tm_footer a {color:#f0f6f0}
+.cakrawala-theme .ep_tm_eprints_logo {background:white;padding:4px;display:inline-block}
+.cakrawala-theme .ep_form_input_grid,.cakrawala-theme .ep_search_buttons {max-width:100%}
+.cakrawala-theme input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),.cakrawala-theme select,.cakrawala-theme textarea {font-family:inherit;max-width:100%}
+.cakrawala-theme .ep_form_text,.cakrawala-theme .ep_form_textarea,.cakrawala-theme .ep_form_select {border:1px solid #aab7a9;border-radius:2px;background:white;color:var(--cak-ink);padding:5px}
+.cakrawala-theme .ep_form_action_button,.cakrawala-theme .ep_search_button,.cakrawala-theme input[type="submit"] {background:var(--cak-green);color:white;border:1px solid var(--cak-deep);border-radius:2px;font-weight:600;cursor:pointer}
+.cakrawala-theme .ep_form_action_button:hover,.cakrawala-theme .ep_search_button:hover,.cakrawala-theme input[type="submit"]:hover {background:var(--cak-deep)}
+.cakrawala-theme .ep_tab_bar a,.cakrawala-theme .ep_tab_bar li {color:var(--cak-deep)}
+@media(max-width:780px) {
+ .cak-masthead,.cak-nav,.cak-session,.cak-footer-inner {padding-left:18px;padding-right:18px}
+ .cak-masthead {min-height:82px;gap:12px;flex-wrap:wrap}
+ .cak-identity img {max-width:100px;max-height:50px}
+ .cakrawala-theme .cak-nav a,.cakrawala-theme .cak-nav a:first-child {padding:12px 12px}
+ .cakrawala-theme #main_content {padding:22px 18px 40px}
+ .cak-discovery {grid-template-columns:1fr}
+ .cak-intro {border-right:0;border-bottom:1px solid var(--cak-line);padding:30px 23px}
+ .cak-intro h2 {font-size:clamp(36px,7vw,53px)}
+ .cak-finder {padding:26px 23px}
+ .cak-directory-row {grid-template-columns:1fr}
+ .cak-directory-row a+a {border-left:0;border-top:1px solid var(--cak-line)}
+ .cakrawala-theme .cak-directory-row a {min-height:0;padding:20px}
+ .cak-services,.cak-footer-inner {flex-direction:column;align-items:flex-start}
+}
+@media print {
+ .cak-header,.cak-footer,.cak-skip {display:none}
+ .cakrawala-theme #main_content {padding:0;max-width:none}
+}
+
+/* CAKRAWALA layout refinement */
+.cakrawala-theme #wrapper,
+.cakrawala-theme #main_content {
+  box-sizing:border-box;
+  min-width:0;
+}
+.cakrawala-theme .cak-identity {
+  color:var(--cak-ink);
+}
+.cakrawala-theme .cak-identity img {
+  width:auto;
+  height:auto;
+  max-width:165px;
+  max-height:64px;
+  flex-shrink:0;
+}
+.cak-brand-name {min-width:0}
+.cak-identity.cak-logo-only {position:relative}
+.cak-identity.cak-logo-only .cak-brand-name {
+  position:absolute;
+  width:1px;
+  height:1px;
+  padding:0;
+  overflow:hidden;
+  clip-path:inset(50%);
+  white-space:nowrap;
+}
+.cakrawala-theme .cak-identity.cak-logo-only img {
+  max-width:min(360px, 75vw);
+  max-height:80px;
+}
+.cak-footer-inner {
+  padding-top:40px;
+  padding-bottom:40px;
+}
+.cakrawala-theme .cak-platform {
+  background:#102a23;
+  color:#d8e8dc;
+  border-top:1px solid rgba(255,255,255,.13);
+  width:100%;
+  box-sizing:border-box;
+}
+.cak-platform-inner {
+  max-width:1260px;
+  margin:0 auto;
+  padding:22px 32px 24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  box-sizing:border-box;
+}
+.cak-platform-note {
+  flex:1 1 auto;
+  min-width:0;
+  font-size:13px;
+  line-height:1.7;
+  overflow-wrap:anywhere;
+}
+.cakrawala-theme .cak-platform-note a {font-size:inherit}
+.cak-platform-logo {flex:0 0 auto}
+.cakrawala-theme .cak-platform-logo a {
+  display:flex;
+  align-items:center;
+  gap:5px;
+  background:#fff;
+  padding:8px 10px;
+  border-radius:3px;
+}
+.cak-platform-logo img {
+  height:auto;
+  max-height:35px;
+  max-width:115px;
+  margin:0;
+  vertical-align:middle;
+}
+@media(max-width:780px) {
+  .cakrawala-theme .cak-identity img {
+    max-width:105px;
+    max-height:50px;
+  }
+  .cakrawala-theme .cak-identity.cak-logo-only img {
+    max-width:min(290px, 75vw);
+    max-height:65px;
+  }
+  .cak-footer-inner {padding-top:30px;padding-bottom:30px}
+  .cak-platform-inner {
+    padding:20px 18px 24px;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:16px;
+  }
+}

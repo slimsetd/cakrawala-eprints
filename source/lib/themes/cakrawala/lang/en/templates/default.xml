@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html SYSTEM "entities.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" xmlns:epc="http://eprints.org/ep3/control">
+  <head>
+    <title><epc:pin ref="title" textonly="yes"/> - <epc:phrase ref="archive_name"/></title>
+    <link rel="icon" href="{$config{rel_path}}/favicon.ico" type="image/x-icon"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <epc:pin ref="head"/>
+  </head>
+  <body class="cakrawala-theme">
+    <epc:pin ref="pagetop"/>
+    <a class="cak-skip" href="#main_content">Skip to content</a>
+    <div id="wrapper">
+      <header class="cak-header">
+        <div class="cak-masthead">
+          <a class="cak-identity cak-logo-only" href="{$config{rel_path}}/">
+            <img src="{$config{rel_path}}/images/sitelogo.png" alt="Repository logo"/>
+            <span class="cak-brand-name"><strong><epc:phrase ref="archive_name"/></strong><small>Institutional Repository</small></span>
+          </a>
+          <a class="cak-account" href="{$config{rel_cgipath}}/users/home">My Account <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="cak-navband">
+          <nav class="cak-nav" aria-label="Main navigation">
+            <a href="{$config{rel_path}}/">Home</a>
+            <a href="{$config{rel_path}}/view/">Browse</a>
+            <a href="{$config{rel_cgipath}}/search/advanced">Advanced Search</a>
+            <a href="{$config{rel_cgipath}}/latest">Latest Additions</a>
+            <a href="{$config{rel_path}}/information.html">About</a>
+          </nav>
+        </div>
+        <div class="cak-session">
+          <epc:pin ref="login_status"/>
+          <epc:pin ref="languages"/>
+        </div>
+      </header>
+      <main id="main_content" tabindex="-1">
+        <div class="ep_tm_page_content">
+          <h1 id="page-title" class="ep_tm_pagetitle"><epc:pin ref="title"/></h1>
+          <epc:pin ref="page"/>
+        </div>
+      </main>
+      <footer class="cak-footer">
+        <div class="cak-footer-inner">
+          <div>
+            <strong class="cak-wordmark">CAKRAWALA</strong>
+            <p>Designed and developed by the <strong>Difoss Development Team.</strong></p>
+            <p>Lead Developer: Dwi Fajar Saputra</p>
+          </div>
+          <div class="cak-footer-links">
+            <a href="https://holding.setiadifoss.org" target="_blank" rel="noopener noreferrer">Difoss website ↗</a>
+            <a href="mailto:halo@setiadifoss.org">halo@setiadifoss.org</a>
+            <a href="mailto:dwifajar@upnvj.ac.id">Lead developer</a>
+            <a href="https://youtube.com/@difoss" target="_blank" rel="noopener noreferrer">Subscribe to Difoss on YouTube ↗</a>
+          </div>
+        </div>
+        <div class="cak-platform ep_noprint">
+          <div class="cak-platform-inner">
+          <div class="cak-platform-note"><epc:phrase ref="template:about_eprints"/></div>
+          <div class="cak-platform-logo">
+            <a rel="external" href="https://eprints.org/software/">
+              <img alt="EPrints Logo" src="{$config{rel_path}}/images/eprintslogo.png"/><img alt="EPrints Flavour Logo" src="{$config{rel_path}}/images/flavour.png" style="width: 28px"/>
+            </a>
+          </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

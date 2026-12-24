@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE page SYSTEM "entities.dtd">
+<xpage:page xmlns="http://www.w3.org/1999/xhtml"
+  xmlns:xpage="http://eprints.org/ep3/xpage"
+  xmlns:epc="http://eprints.org/ep3/control">
+  <xpage:title>Discover research</xpage:title>
+  <xpage:body>
+    <div class="cak-home">
+      <section class="cak-discovery" aria-label="Discover research">
+        <div class="cak-intro">
+          <p class="cak-kicker">Research and digital collections</p>
+          <h2>Find the research.<br/>Follow the knowledge.</h2>
+          <p>Discover scholarly publications and digital resources from <epc:phrase ref="archive_name"/>.</p>
+          <a class="cak-textlink" href="{$config{rel_path}}/information.html">About this repository <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="cak-finder">
+          <h2>Search the repository</h2>
+          <p>Explore the collection by title, author or keyword.</p>
+          <form class="cak-search" method="get" action="{$config{rel_cgipath}}/search">
+            <label for="cak-query">Search terms</label>
+            <input id="cak-query" type="text" name="q" placeholder="Enter keywords..." required="required"/>
+            <input type="hidden" name="_action_search" value="Search"/>
+            <input type="hidden" name="_order" value="bytitle"/>
+            <input type="hidden" name="basic_srchtype" value="ALL"/>
+            <input type="hidden" name="_satisfyall" value="ALL"/>
+            <button type="submit">Search collection <span aria-hidden="true">→</span></button>
+          </form>
+          <a class="cak-advanced" href="{$config{rel_cgipath}}/search/advanced">Use advanced search</a>
+        </div>
+      </section>
+      <section class="cak-directory" aria-labelledby="cak-directory-title">
+        <div class="cak-directory-head"><h2 id="cak-directory-title">Explore the collection</h2></div>
+        <div class="cak-directory-row">
+          <a href="{$config{rel_path}}/view/"><span><strong>Browse collections</strong><small>Explore the available browse categories and subjects.</small></span><span class="cak-arrow" aria-hidden="true">↗</span></a>
+          <a href="{$config{rel_cgipath}}/latest"><span><strong>Latest additions</strong><small>Discover recently deposited research and publications.</small></span><span class="cak-arrow" aria-hidden="true">↗</span></a>
+          <a href="{$config{rel_cgipath}}/search/advanced"><span><strong>Advanced search</strong><small>Refine a search using the repository's metadata fields.</small></span><span class="cak-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+      <section class="cak-services" aria-label="Repository information">
+        <div><h2>Repository services</h2><p>Find information about access, interoperability and updates.</p></div>
+        <nav aria-label="Repository services">
+          <a href="{$config{rel_path}}/policies.html">Repository policies</a>
+          <a href="{$config{rel_cgipath}}/oai2?verb=Identify">OAI-PMH</a>
+          <a href="{$config{rel_cgipath}}/latest_tool?output=RSS2">RSS feed</a>
+        </nav>
+      </section>
+    </div>
+  </xpage:body>
+</xpage:page>

@@ -1,0 +1,66 @@
+Source provenance: installed EPrints 3.4.5 example/theme interfaces.
+See EPrints-COPYING.txt. Other notices remain subject to upstream terms.
+This file records copyright and licence markings found in the upstream source.
+
+--- lib/themes/example/templates/default.xml ---
+No inline copyright/licence marking detected: consult the upstream distribution licence.
+
+--- lib/themes/example/templates/default_internal.xml ---
+No inline copyright/licence marking detected: consult the upstream distribution licence.
+
+--- lib/themes/example/lang/en/static/index.xpage ---
+No inline copyright/licence marking detected: consult the upstream distribution licence.
+
+--- ingredients/bazaar/plugins/EPrints/Plugin/Screen/EPMC/Theme.pm ---
+
+=head1 COPYRIGHT
+
+=for COPYRIGHT BEGIN
+
+Copyright 2022 University of Southampton.
+EPrints 3.4 is supplied by EPrints Services.
+
+
+=for COPYRIGHT END
+
+=for LICENSE BEGIN
+
+This file is part of EPrints 3.4 L<http://www.eprints.org/>.
+EPrints 3.4 and this file are released under the terms of the
+GNU Lesser General Public License version 3 as published by
+the Free Software Foundation unless otherwise stated.
+
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+See the GNU Lesser General Public License for more details.
+
+You should have received a copy of the GNU Lesser General Public
+
+=for LICENSE END
+
+
+--- lib/cfg.d/branding.pl ---
+
+=head1 COPYRIGHT
+
+=for COPYRIGHT BEGIN
+
+Copyright 2022 University of Southampton.
+EPrints 3.4 is supplied by EPrints Services.
+
+
+=for COPYRIGHT END
+
+=for LICENSE BEGIN
+
+This file is part of EPrints 3.4 L<http://www.eprints.org/>.
+EPrints 3.4 and this file are released under the terms of the
+GNU Lesser General Public License version 3 as published by
+the Free Software Foundation unless otherwise stated.
+
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+See the GNU Lesser General Public License for more details.
+
+You should have received a copy of the GNU Lesser General Public
+
+=for LICENSE END
+
